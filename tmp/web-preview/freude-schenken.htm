@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Gutscheine für Paula’s Garden.">
+    <title>Freude schenken | Paula’s Garden</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart-store.js" defer></script>
+    <script src="gift.js?v=3" defer></script>
+  </head>
+  <body class="gift-page">
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="site-header__inner shell">
+        <a class="brand" href="index.htm" aria-label="Paula’s Garden – Startseite">
+          <img src="Assets/Logo/Logo.svg" alt="Paula’s Garden">
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a class="site-nav__link" href="index.htm">Startseite</a>
+          <a class="site-nav__link" href="lovestory.htm">Paula’s Garden-Lovestory</a>
+          <a class="site-nav__link" href="angebote.htm">Angebote</a>
+          <a class="site-nav__link site-nav__link--active" href="freude-schenken.htm" aria-current="page">Freude schenken</a>
+          <a class="site-nav__link" href="events.htm">Grüne Events</a>
+          <a class="site-nav__link site-nav__link--cart" href="warenkorb.htm">Warenkorb <span class="cart-count" data-cart-count>0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="inner-page shell">
+      <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+        <a href="index.htm">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Freude schenken</span>
+      </nav>
+
+      <section class="page-hero page-hero--gift" aria-labelledby="gift-title">
+        <div class="page-hero__copy">
+          <p class="eyebrow">Freude schenken</p>
+          <h1 id="gift-title">Gutscheine für Paula’s Garden</h1>
+          <p class="page-hero__lead">Verschenke pures Gartenglück!</p>
+          <p>Wähle eins der Motive sowie deinen Wunschbetrag aus. Schreibe den Namen des beschenkten Menschen in die Eingabemaske. Dein Gutschein wird durch deine Bestellung direkt hier in Paula’s Garden ausgedruckt. Du kannst ihn sofort bezahlen und mitnehmen!</p>
+        </div>
+        <img src="Assets/Imgs/Strauss_2.jpg" alt="Bunter Blumenstrauß neben herbstlicher Dekoration" loading="eager">
+        <a class="page-hero__scroll" href="#gift-controls">
+          <span>Gutschein gestalten</span><span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="gift-builder" id="gift-controls" aria-labelledby="builder-title">
+        <div class="gift-builder__layout">
+          <div class="gift-builder__preview">
+            <div class="gift-builder__preview-heading">
+              <p class="eyebrow">Live-Vorschau</p>
+              <h2 id="builder-title">Dein individueller Gutschein</h2>
+            </div>
+            <div class="voucher-preview" id="voucher-preview" aria-live="polite">
+              <div class="voucher-preview__topline">
+                <span id="preview-motif">Roses and more</span>
+                <img src="Assets/Logo/Logo.svg" alt="Paula’s Garden">
+              </div>
+              <div class="voucher-preview__image"><img id="preview-image" src="Assets/Imgs/Rose.jpg" alt="Gutscheinmotiv Roses and more"></div>
+              <div class="voucher-preview__bottomline">
+                <p id="preview-recipient">Für wen ist der Geschenkgutschein?</p>
+                <strong id="preview-amount">Wunschbetrag Euro</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="gift-builder__controls">
+            <form class="gift-form" action="#" method="post">
+              <fieldset>
+                <legend>Wähle dein Motiv</legend>
+                <div class="motif-grid">
+                  <label class="motif-card">
+                    <input class="motif-card__input" type="radio" name="motiv" value="roses-and-more" checked>
+                    <span class="motif-card__visual"><img src="Assets/Imgs/Rose.jpg" alt=""></span>
+                    <span class="motif-card__name">Roses and more</span>
+                    <span class="motif-card__meta">Motiv 1</span>
+                    <span class="motif-card__action">Motiv auswählen <span aria-hidden="true">→</span></span>
+                  </label>
+                  <label class="motif-card">
+                    <input class="motif-card__input" type="radio" name="motiv" value="flowerpower">
+                    <span class="motif-card__visual motif-card__visual--flower"><img src="Assets/Imgs/Gerbera.jpg" alt=""></span>
+                    <span class="motif-card__name">Flowerpower</span>
+                    <span class="motif-card__meta">Motiv 2</span>
+                    <span class="motif-card__action">Motiv auswählen <span aria-hidden="true">→</span></span>
+                  </label>
+                  <label class="motif-card">
+                    <input class="motif-card__input" type="radio" name="motiv" value="happy-bees">
+                    <span class="motif-card__visual motif-card__visual--bees"><img src="Assets/Imgs/Sommergarten.jpg" alt=""></span>
+                    <span class="motif-card__name">Happy Bees</span>
+                    <span class="motif-card__meta">Motiv 3</span>
+                    <span class="motif-card__action">Motiv auswählen <span aria-hidden="true">→</span></span>
+                  </label>
+                  <label class="motif-card">
+                    <input class="motif-card__input" type="radio" name="motiv" value="spooky-halloween">
+                    <span class="motif-card__visual motif-card__visual--halloween"><img src="Assets/Imgs/Helloween_Kuerbis.jpg" alt=""></span>
+                    <span class="motif-card__name">Spooky Halloween</span>
+                    <span class="motif-card__meta">Motiv 4</span>
+                    <span class="motif-card__action">Motiv auswählen <span aria-hidden="true">→</span></span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <div class="gift-form__columns">
+                <fieldset>
+                  <legend>Weitere Angaben für den Geschenkgutschein</legend>
+                  <div class="form-field">
+                    <label for="recipient">1. Für wen ist der Geschenkgutschein?</label>
+                    <input id="recipient" name="recipient" type="text" maxlength="30" placeholder="Textfeld mit max. 30 Stellen" autocomplete="name" required>
+                  </div>
+
+                  <fieldset class="amount-options">
+                    <legend>2. Wähle deinen Wunschbetrag</legend>
+                    <label><input type="radio" name="amount" value="10" required> <span>10 Euro</span></label>
+                    <label><input type="radio" name="amount" value="25"> <span>25 Euro</span></label>
+                    <label><input type="radio" name="amount" value="50"> <span>50 Euro</span></label>
+                    <label><input type="radio" name="amount" value="100"> <span>100 Euro</span></label>
+                    <label class="amount-options__custom"><input type="radio" name="amount" value="custom"> <span>Wunschbetrag Euro</span><input type="number" name="custom-amount" inputmode="numeric" min="1" step="1" aria-label="Wunschbetrag Euro"></label>
+                  </fieldset>
+                </fieldset>
+
+                <fieldset>
+                  <legend>Angaben zum Käufer</legend>
+                  <div class="form-grid">
+                    <div class="form-field"><label for="first-name">Vorname*</label><input id="first-name" name="first-name" type="text" autocomplete="given-name" required></div>
+                    <div class="form-field"><label for="last-name">Name*</label><input id="last-name" name="last-name" type="text" autocomplete="family-name" required></div>
+                    <div class="form-field form-field--wide"><label for="street">Straße*</label><input id="street" name="street" type="text" autocomplete="street-address" required></div>
+                    <div class="form-field"><label for="house-number">Hausnummer*</label><input id="house-number" name="house-number" type="text" autocomplete="address-line2" required></div>
+                    <div class="form-field"><label for="postal-code">Postleitzahl*</label><input id="postal-code" name="postal-code" type="text" inputmode="numeric" autocomplete="postal-code" required></div>
+                    <div class="form-field form-field--wide"><label for="city">Ort*</label><input id="city" name="city" type="text" autocomplete="address-level2" required></div>
+                  </div>
+                  <label class="consent"><input type="checkbox" name="consent" required><span>Ich habe die Datenschutzerklärung zur Kenntnis genommen. Ich stimme zu, dass meine Angaben und Daten elektronisch erhoben und gespeichert werden. Die Einwilligung kann ich jederzeit für die Zukunft widerrufen. *</span></label>
+                </fieldset>
+              </div>
+
+              <div class="gift-form__footer">
+                <p>* Pflichtfeld</p>
+                <div class="gift-form__actions">
+                  <button class="button button--primary" type="button" id="add-to-cart">In den Warenkorb</button>
+                  <button class="button button--secondary" type="button" disabled>Jetzt verpflichtend kaufen</button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <section class="cart-panel" id="cart-panel" hidden aria-labelledby="cart-title">
+        <div class="cart-panel__header">
+          <div>
+            <p class="eyebrow">Freude schenken</p>
+            <h2 id="cart-title">Warenkorb</h2>
+          </div>
+          <p class="cart-panel__status" id="cart-status" role="status"></p>
+        </div>
+        <div class="cart-item" id="cart-item">
+          <div class="cart-item__preview" id="cart-item-preview">
+            <img id="cart-item-image" src="Assets/Imgs/Rose.jpg" alt="">
+          </div>
+          <div class="cart-item__content">
+            <p class="cart-item__label">Gutschein</p>
+            <h3 id="cart-item-motif">Roses and more</h3>
+            <p>Für: <span id="cart-item-recipient">–</span></p>
+            <p>Betrag: <span id="cart-item-amount">–</span></p>
+          </div>
+          <div class="cart-item__quantity">
+            <span class="cart-item__label">Menge</span>
+            <div class="quantity-control">
+              <button type="button" data-cart-action="decrease" aria-label="Menge verringern">−</button>
+              <output id="cart-quantity" aria-label="Menge">1</output>
+              <button type="button" data-cart-action="increase" aria-label="Menge erhöhen">+</button>
+            </div>
+            <button class="text-button" type="button" data-cart-action="remove">Entfernen</button>
+          </div>
+          <p class="cart-item__total" id="cart-item-total">0,00 Euro</p>
+        </div>
+        <div class="cart-panel__footer">
+          <p>Der Kaufabschluss folgt im nächsten Schritt.</p>
+          <a class="button button--primary" href="warenkorb.htm">Warenkorb öffnen</a>
+          <button class="button button--secondary" type="button" disabled>Jetzt verpflichtend kaufen</button>
+        </div>
+      </section>
+
+      <details class="confirmation-note">
+        <summary>Bestellbestätigung</summary>
+        <p>Die Bestellung deines Gutscheins ist eingegangen und wird für dich gedruckt. Du kannst ihn in 10 Minuten an der Kasse 4 abholen und direkt mit deinen weiteren Einkäufen bezahlen. Wir wünschen dir und dem von dir beschenkten Menschen viel Freude damit.</p>
+        <p>Dein Paula’s Garden Team</p>
+      </details>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <img src="Assets/Logo/Logo.svg" alt="" aria-hidden="true">
+        <span>Gerken Gartencenter</span>
+      </div>
+    </footer>
+  </body>
+</html>

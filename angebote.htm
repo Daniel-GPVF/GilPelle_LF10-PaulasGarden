@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Saisonal wechselnde Angebote von Paula’s Garden.">
+    <title>Blühende Angebote | Paula’s Garden</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart-store.js" defer></script>
+    <script src="offers.js" defer></script>
+  </head>
+    <body class="offers-page">
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="site-header__inner shell">
+        <a class="brand" href="index.htm" aria-label="Paula’s Garden – Startseite">
+          <img src="Assets/Logo/Logo.svg" alt="Paula’s Garden">
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a class="site-nav__link" href="index.htm">Startseite</a>
+          <a class="site-nav__link" href="lovestory.htm">Paula’s Garden-Lovestory</a>
+          <a class="site-nav__link site-nav__link--active" href="angebote.htm" aria-current="page">Angebote</a>
+          <a class="site-nav__link" href="freude-schenken.htm">Freude schenken</a>
+          <a class="site-nav__link" href="events.htm">Grüne Events</a>
+          <a class="site-nav__link site-nav__link--cart" href="warenkorb.htm">Warenkorb <span class="cart-count" data-cart-count>0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="inner-page shell">
+      <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+        <a href="index.htm">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Blühende Angebote</span>
+      </nav>
+
+      <section class="page-hero" aria-labelledby="offers-title">
+        <div class="page-hero__copy">
+          <p class="eyebrow">Blühende Angebote</p>
+          <h1 id="offers-title">Wachse über dich hinaus!</h1>
+          <p class="page-hero__lead">Hier findest du die saisonal wechselnden Angebote von Paula’s Garden</p>
+        </div>
+        <img src="Assets/Imgs/Herbstpflanzen_2.jpg" alt="Herbstliche Pflanzen und Blumen in warmen Farben" loading="eager">
+        <a class="page-hero__scroll" href="#offers-controls">
+          <span>Zu den Angeboten</span><span aria-hidden="true">↓</span>
+        </a>
+      </section>
+
+      <section class="season-intro" aria-labelledby="season-title">
+        <div>
+          <p class="eyebrow">Paula’s Garden</p>
+          <h2 id="season-title">Bereit für die kalte Jahreszeit?</h2>
+        </div>
+        <p>Mit unseren Angeboten kommst du farbenfroh durch Herbst und Winter!</p>
+      </section>
+
+      <section id="offers-controls" aria-label="Saisonale Angebote">
+        <div class="product-grid">
+          <article class="product-card" data-product-id="herbstastern-mix" data-price="3.99">
+            <div class="product-card__image"><img src="Assets/Imgs/Herbstastern.jpg" alt="Blühende Herbstastern in leuchtendem Pink" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Herbstastern-Mix</h2>
+              <p class="product-card__description">Wenn viele Blumen schon verblüht sind, bringt die Herbstaster noch frische Farbe in dein Blumenbeet!</p>
+              <p class="product-card__price">2-Liter-Topf, 3,99 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Herbstastern-Mix auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="chrysantheme" data-price="4.99">
+            <div class="product-card__image"><img src="Assets/Imgs/Chrysantheme.jpg" alt="Orangefarbene Chrysanthemenblüten" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Chrysantheme</h2>
+              <p class="product-card__description">Anspruchslos und pflegeleicht: Die Chrysantheme ist die perfekte Herbstblume für Anfänger!</p>
+              <p class="product-card__price">verschiedene Farben, 4,99 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Chrysantheme auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="herbstanemone" data-price="14.90">
+            <div class="product-card__image"><img src="Assets/Imgs/Herbstanemone%202.jpg" alt="Zarte rosafarbene Herbstanemonen" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Herbstanemone</h2>
+              <p class="product-card__description">Diese Blume besticht durch zarte Blüten, die bis spät im Oktober blühen.</p>
+              <p class="product-card__price">2-Liter-Topf, 14,90 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Herbstanemone auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="winterheide" data-price="4.75">
+            <div class="product-card__image"><img src="Assets/Imgs/Winterheide.jpg" alt="Winterheide in roten und violetten Farbtönen" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Winterheide (Roter Strauch)</h2>
+              <p class="product-card__description">Die immergrüne Winterheide bringt Farbe in die kalte Jahreszeit und erfreut nicht nur Menschen, sondern auch Bienen, die im Frühjahr von ihnen angezogen werden.</p>
+              <p class="product-card__price">4,75 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Winterheide als roten Strauch auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="ringelblume" data-price="4.79">
+            <div class="product-card__image"><img src="Assets/Imgs/Ringelblume.jpg" alt="Orangefarbene Ringelblumen im Garten" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Ringelblume</h2>
+              <p class="product-card__description">Diese Alleskönnerin hält herbstlichen Temperaturen problemlos stand und verbessert nicht nur die Bodenqualität – sie ist auch als Heilpflanze bekannt.</p>
+              <p class="product-card__price">2-Liter-Topf, 4,79 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Ringelblume auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+
+          <article class="product-card" data-product-id="alpenveilchen" data-price="3.99">
+            <div class="product-card__image"><img src="Assets/Imgs/Alpenveilchen.jpg" alt="Rosa Alpenveilchen zwischen grünen Blättern" loading="lazy"></div>
+            <div class="product-card__body">
+              <h2>Alpenveilchen</h2>
+              <p class="product-card__description">Die zarten Blüten des Alpenveilchens sind zeitlos – und blühen sogar bis Februar!</p>
+              <p class="product-card__price">10,5 cm Topf, 3,99 Euro</p>
+              <button class="button button--secondary product-card__action" type="button" data-offer-action="open" aria-label="Alpenveilchen auswählen" aria-haspopup="dialog" aria-controls="offer-dialog">Produkt auswählen <span aria-hidden="true">→</span></button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="offer-cart-panel" id="offer-cart-panel" hidden aria-labelledby="offer-cart-title">
+        <div class="offer-cart-panel__header">
+          <div>
+            <p class="eyebrow">Deine Auswahl</p>
+            <h2 id="offer-cart-title">Warenkorb</h2>
+          </div>
+          <p class="offer-cart-panel__status" id="offer-cart-status" role="status"></p>
+        </div>
+        <div class="offer-cart__items" id="offer-cart-items"></div>
+        <div class="offer-cart-panel__footer">
+          <div>
+            <span>Gesamtsumme</span>
+            <strong id="offer-cart-total">0,00 Euro</strong>
+          </div>
+          <div>
+            <p>Der Kaufabschluss folgt im nächsten Schritt.</p>
+            <a class="button button--primary" href="warenkorb.htm">Warenkorb öffnen</a>
+            <button class="button button--secondary" type="button" disabled>Jetzt verpflichtend kaufen</button>
+          </div>
+        </div>
+      </section>
+
+      <template id="offer-cart-item-template">
+        <article class="offer-cart-item">
+          <div class="offer-cart-item__image"><img data-cart-image src="" alt=""></div>
+          <div class="offer-cart-item__content">
+            <p class="offer-cart-item__label" data-cart-kind>Angebot</p>
+            <h3 data-cart-name></h3>
+            <p data-cart-price></p>
+            <p data-cart-details></p>
+          </div>
+          <div class="offer-cart-item__quantity">
+            <span class="offer-cart-item__label">Menge</span>
+            <div class="offer-quantity-control">
+              <button type="button" data-cart-action="decrease" aria-label="Menge verringern">−</button>
+              <output data-cart-quantity aria-label="Menge">1</output>
+              <button type="button" data-cart-action="increase" aria-label="Menge erhöhen">+</button>
+            </div>
+            <button class="text-button" type="button" data-cart-action="remove">Entfernen</button>
+          </div>
+          <p class="offer-cart-item__total" data-cart-total>0,00 Euro</p>
+        </article>
+      </template>
+
+      <dialog class="offer-dialog" id="offer-dialog" aria-labelledby="offer-dialog-title" aria-describedby="offer-dialog-description">
+        <div class="offer-dialog__inner">
+          <button class="offer-dialog__close" id="close-offer-dialog" type="button" aria-label="Produktauswahl schließen">×</button>
+          <div class="offer-dialog__image"><img id="offer-dialog-image" src="Assets/Imgs/Herbstastern.jpg" alt=""></div>
+          <div class="offer-dialog__content">
+            <p class="eyebrow">Blühende Angebote</p>
+            <h2 id="offer-dialog-title">Produkt auswählen</h2>
+            <p id="offer-dialog-description"></p>
+            <p class="offer-dialog__price" id="offer-dialog-price"></p>
+            <div class="offer-dialog__options">
+              <label for="offer-quantity">Wunschmenge</label>
+              <input id="offer-quantity" name="offer-quantity" type="number" min="1" step="1" value="1" required>
+            </div>
+            <div class="offer-dialog__actions">
+              <button class="button button--secondary" id="cancel-offer-dialog" type="button">Abbrechen</button>
+              <button class="button button--primary" id="add-offer-to-cart" type="button">In den Warenkorb</button>
+            </div>
+          </div>
+        </div>
+      </dialog>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <img src="Assets/Logo/Logo.svg" alt="" aria-hidden="true">
+        <span>Gerken Gartencenter</span>
+      </div>
+    </footer>
+  </body>
+</html>

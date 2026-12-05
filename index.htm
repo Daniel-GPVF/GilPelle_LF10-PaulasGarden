@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Paula’s Garden – Pflanzen, Angebote, Geschenkgutscheine und Grüne Events."
+    />
+    <title>Paula’s Garden</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="cart-store.js" defer></script>
+  </head>
+    <body>
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="site-header__inner shell">
+        <a
+          class="brand"
+          href="index.htm"
+          aria-label="Paula’s Garden – Startseite"
+        >
+          <img src="Assets/Logo/Logo.svg" alt="Paula’s Garden" />
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a
+            class="site-nav__link site-nav__link--active"
+            href="index.htm"
+            aria-current="page"
+            >Startseite</a
+          >
+          <a class="site-nav__link" href="lovestory.htm"
+            >Paula’s Garden-Lovestory</a
+          >
+          <a class="site-nav__link" href="angebote.htm">Angebote</a>
+          <a class="site-nav__link" href="freude-schenken.htm"
+            >Freude schenken</a
+          >
+          <a class="site-nav__link" href="events.htm">Grüne Events</a>
+          <a class="site-nav__link site-nav__link--cart" href="warenkorb.htm"
+            >Warenkorb <span class="cart-count" data-cart-count>0</span></a
+          >
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="home-hero shell" aria-labelledby="home-title">
+        <div class="home-hero__copy">
+          <p class="eyebrow">Paula’s Garden</p>
+          <h1 id="home-title">Paula’s Garden</h1>
+          <p class="home-hero__intro">
+            Eine Worpsweder Lovestory: Paula’s Garden
+          </p>
+        </div>
+      </section>
+
+      <section class="tile-section shell" aria-labelledby="explore-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Paula’s Garden entdecken</p>
+            <h2 id="explore-title">Paula’s Garden entdecken</h2>
+          </div>
+        </div>
+
+        <div class="tile-grid">
+          <a class="feature-tile" href="lovestory.htm">
+            <img
+              src="Assets/Imgs/Floristin.jpg"
+              alt="Floristin mit einem frischen Blumenstrauß"
+              loading="eager"
+            />
+            <span class="feature-tile__shade"></span>
+            <span class="feature-tile__content">
+              <span class="feature-tile__index">01</span>
+              <span class="feature-tile__title">Paula’s Garden Lovestory</span>
+              <span class="feature-tile__caption"
+                >Eine Worpsweder Lovestory: Paula’s Garden</span
+              >
+            </span>
+            <span class="feature-tile__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="feature-tile feature-tile--offers" href="angebote.htm">
+            <img
+              src="Assets/Imgs/Herbstastern.jpg"
+              alt="Leuchtend pinke Herbstastern"
+              loading="eager"
+            />
+            <span class="feature-tile__shade"></span>
+            <span class="feature-tile__content">
+              <span class="feature-tile__index">02</span>
+              <span class="feature-tile__title">Blühende Angebote</span>
+              <span class="feature-tile__caption"
+                >Wachse über dich hinaus!</span
+              >
+            </span>
+            <span class="feature-tile__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a
+            class="feature-tile feature-tile--gifts"
+            href="freude-schenken.htm"
+          >
+            <img
+              src="Assets/Imgs/Rose.jpg"
+              alt="Rosa Rosenblüten in voller Blüte"
+              loading="eager"
+            />
+            <span class="feature-tile__shade"></span>
+            <span class="feature-tile__content">
+              <span class="feature-tile__index">03</span>
+              <span class="feature-tile__title">Freude schenken</span>
+              <span class="feature-tile__caption"
+                >Verschenke pures Gartenglück!</span
+              >
+            </span>
+            <span class="feature-tile__arrow" aria-hidden="true">↗</span>
+          </a>
+
+          <a class="feature-tile feature-tile--events" href="events.htm">
+            <img
+              src="Assets/Imgs/Kranzbinden.jpg"
+              alt="Hände binden einen grünen Kranz"
+              loading="eager"
+            />
+            <span class="feature-tile__shade"></span>
+            <span class="feature-tile__content">
+              <span class="feature-tile__index">04</span>
+              <span class="feature-tile__title">Grüne Events</span>
+              <span class="feature-tile__caption"
+                >Wachse über dich hinaus!</span
+              >
+            </span>
+            <span class="feature-tile__arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <img src="Assets/Logo/Logo.svg" alt="" aria-hidden="true" />
+        <span>Gerken Gartencenter</span>
+      </div>
+    </footer>
+  </body>
+</html>

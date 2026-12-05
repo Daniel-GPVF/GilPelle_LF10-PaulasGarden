@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Dein Warenkorb bei Paula’s Garden.">
+    <title>Warenkorb | Paula’s Garden</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="cart-store.js" defer></script>
+    <script src="cart-page.js" defer></script>
+  </head>
+    <body>
+    <a class="skip-link" href="#main-content">Zum Inhalt springen</a>
+
+    <header class="site-header">
+      <div class="site-header__inner shell">
+        <a class="brand" href="index.htm" aria-label="Paula’s Garden – Startseite">
+          <img src="Assets/Logo/Logo.svg" alt="Paula’s Garden">
+        </a>
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <a class="site-nav__link" href="index.htm">Startseite</a>
+          <a class="site-nav__link" href="lovestory.htm">Paula’s Garden-Lovestory</a>
+          <a class="site-nav__link" href="angebote.htm">Angebote</a>
+          <a class="site-nav__link" href="freude-schenken.htm">Freude schenken</a>
+          <a class="site-nav__link" href="events.htm">Grüne Events</a>
+          <a class="site-nav__link site-nav__link--cart site-nav__link--active" href="warenkorb.htm" aria-current="page">Warenkorb <span class="cart-count" data-cart-count>0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="inner-page shell">
+      <nav class="breadcrumb" aria-label="Brotkrümelnavigation">
+        <a href="index.htm">Startseite</a><span aria-hidden="true">/</span><span aria-current="page">Warenkorb</span>
+      </nav>
+
+      <section class="cart-page__hero" aria-labelledby="cart-page-title">
+        <p class="eyebrow">Deine Auswahl</p>
+        <h1 id="cart-page-title">Warenkorb</h1>
+        <p>Hier findest du deine ausgewählten Angebote und Geschenkgutscheine gesammelt an einem Ort.</p>
+      </section>
+
+      <section class="offer-cart-panel cart-page__panel" id="global-cart-panel" aria-labelledby="global-cart-title">
+        <div class="offer-cart-panel__header">
+          <div>
+            <p class="eyebrow">Paula’s Garden</p>
+            <h2 id="global-cart-title">Deine Produkte</h2>
+          </div>
+          <p class="offer-cart-panel__status" id="global-cart-status" role="status"></p>
+        </div>
+        <div class="offer-cart__items" id="global-cart-items"></div>
+        <div class="offer-cart-panel__footer">
+          <div>
+            <span>Gesamtsumme</span>
+            <strong id="global-cart-total">0,00 Euro</strong>
+          </div>
+          <div>
+            <p>Der Kaufabschluss folgt im nächsten Schritt.</p>
+            <button class="button button--secondary" type="button" disabled>Jetzt verpflichtend kaufen</button>
+          </div>
+        </div>
+      </section>
+
+      <section class="cart-empty" id="global-cart-empty" hidden aria-labelledby="cart-empty-title">
+        <p class="eyebrow">Noch nichts ausgewählt</p>
+        <h2 id="cart-empty-title">Dein Warenkorb ist leer.</h2>
+        <p>Entdecke unsere saisonalen Angebote oder gestalte einen Geschenkgutschein.</p>
+        <div class="cart-empty__actions">
+          <a class="button button--primary" href="angebote.htm">Zu den Angeboten</a>
+          <a class="button button--secondary" href="freude-schenken.htm">Gutschein gestalten</a>
+        </div>
+      </section>
+
+      <template id="global-cart-item-template">
+        <article class="offer-cart-item">
+          <div class="offer-cart-item__image"><img data-cart-image src="" alt=""></div>
+          <div class="offer-cart-item__content">
+            <p class="offer-cart-item__label" data-cart-kind></p>
+            <h3 data-cart-name></h3>
+            <p data-cart-price></p>
+            <p data-cart-details></p>
+          </div>
+          <div class="offer-cart-item__quantity">
+            <span class="offer-cart-item__label">Menge</span>
+            <div class="offer-quantity-control">
+              <button type="button" data-cart-action="decrease" aria-label="Menge verringern">−</button>
+              <output data-cart-quantity aria-label="Menge">1</output>
+              <button type="button" data-cart-action="increase" aria-label="Menge erhöhen">+</button>
+            </div>
+            <button class="text-button" type="button" data-cart-action="remove">Entfernen</button>
+          </div>
+          <p class="offer-cart-item__total" data-cart-total>0,00 Euro</p>
+        </article>
+      </template>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell site-footer__inner">
+        <img src="Assets/Logo/Logo.svg" alt="" aria-hidden="true">
+        <span>Gerken Gartencenter</span>
+      </div>
+    </footer>
+  </body>
+</html>
